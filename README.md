@@ -48,3 +48,6 @@ python image_test.py
 The other information can e-mail the authors by 12412081@zju.edu.cn 
 
 The paper title: Stress-Diff: An advanced conditional diffusion model for stress field prediction in drilled flange connections under seismic loading
+
+
+link: https://www.sciencedirect.com/science/article/pii/S1474034625009942
